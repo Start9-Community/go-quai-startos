@@ -12,7 +12,7 @@ export const current = VersionInfo.of({
     pl_PL:
       'Wymagana aktualizacja. Aktualizuje go-quai do wersji v0.57.1, która obsługuje aktualizację sieci Polaris. Wcześniejsze wersje tego pakietu zatrzymują synchronizację na stałym bloku i nigdy go nie przekraczają, niezależnie od tego, ile razy zostaną uruchomione ponownie lub zsynchronizowane od nowa. Naprawia też awarię, która mogła uniemożliwić uruchomienie węzła po nieprawidłowym zamknięciu.',
     fr_FR:
-      "Mise à jour nécessaire. Met go-quai à jour vers la v0.57.1, qui prend en charge la mise à niveau réseau Polaris. Les versions précédentes de ce paquet cessent de se synchroniser à un bloc fixe et ne le dépassent jamais, quel que soit le nombre de redémarrages ou de resynchronisations. Corrige également un plantage qui pouvait empêcher le nœud de démarrer après un arrêt brutal.",
+      'Mise à jour nécessaire. Met go-quai à jour vers la v0.57.1, qui prend en charge la mise à niveau réseau Polaris. Les versions précédentes de ce paquet cessent de se synchroniser à un bloc fixe et ne le dépassent jamais, quel que soit le nombre de redémarrages ou de resynchronisations. Corrige également un plantage qui pouvait empêcher le nœud de démarrer après un arrêt brutal.',
   },
   migrations: {
     up: async ({ effects }) => {},
